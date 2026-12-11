@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow – Kanban Workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>TaskFlow</h1>
+    <p>Collaborative Sprint &amp; Kanban Workspace</p>
+  </header>
+
+  <form id="task-form" class="task-form" autocomplete="off">
+    <input type="text" id="task-title" placeholder="Add a new task..." aria-label="Task title">
+    <select id="task-priority" aria-label="Priority">
+      <option value="low">Low</option>
+      <option value="medium" selected>Medium</option>
+      <option value="high">High</option>
+    </select>
+    <button type="submit">Add Task</button>
+  </form>
+  <p id="form-error" class="form-error" role="alert"></p>
+
+  <main class="board" id="board">
+    <section class="column">
+      <h2>To Do <span class="count" id="count-todo">0</span></h2>
+      <div class="cards" id="todo"></div>
+    </section>
+    <section class="column">
+      <h2>In Progress <span class="count" id="count-doing">0</span></h2>
+      <div class="cards" id="doing"></div>
+    </section>
+    <section class="column">
+      <h2>Done <span class="count" id="count-done">0</span></h2>
+      <div class="cards" id="done"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
